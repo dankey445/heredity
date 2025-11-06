@@ -1,0 +1,26 @@
+{
+	"Arthur": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	},
+	"Charlie": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	},
+	"Fred": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	},
+	"Ginny": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	},
+	"Molly": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	},
+	"Ron": {
+		"gene": {"2": 0, "1": 0, "0": 0},
+		"trait": {"True": 0, "False": 0}
+	}
+}
